@@ -25,7 +25,7 @@ I learn quickly, I like reading other people's code, and I am looking for a juni
 
 ### Awn
 
-[Live site](https://awn-meals.vercel.app) · [Source](https://github.com/Sabbagh96/awn-platform)
+<a href="https://awn-meals.vercel.app"><img src="assets/live.svg" alt="Live site" height="26" /></a> <a href="https://github.com/Sabbagh96/awn-platform"><img src="assets/code.svg" alt="Source code" height="26" /></a>
 
 <a href="https://awn-meals.vercel.app"><img src="docs/shots/awn-live.png" alt="Awn: surplus food donation platform" width="100%" /></a>
 
@@ -37,7 +37,7 @@ Donors post meals, charities reserve them, volunteers deliver, and one admin das
 
 ### The Wild Oasis
 
-[Live site](https://wild-oasis-hq.vercel.app/dashboard) · [Source](https://github.com/Sabbagh96/the-wild-oasis)
+<a href="https://wild-oasis-hq.vercel.app/dashboard"><img src="assets/live.svg" alt="Live site" height="26" /></a> <a href="https://github.com/Sabbagh96/the-wild-oasis"><img src="assets/code.svg" alt="Source code" height="26" /></a>
 
 <a href="https://wild-oasis-hq.vercel.app/dashboard"><img src="docs/shots/wild-oasis.png" alt="The Wild Oasis: hotel operations dashboard" width="100%" /></a>
 
@@ -49,7 +49,7 @@ Cabins, bookings, check-ins and a seven-day sales chart, with email auth and row
 
 ### Amazon Clone
 
-[Live site](https://mibrahim-store.vercel.app) · [Source](https://github.com/Sabbagh96/Amazon-clone)
+<a href="https://mibrahim-store.vercel.app"><img src="assets/live.svg" alt="Live site" height="26" /></a> <a href="https://github.com/Sabbagh96/Amazon-clone"><img src="assets/code.svg" alt="Source code" height="26" /></a>
 
 <a href="https://mibrahim-store.vercel.app"><img src="docs/shots/store.png" alt="Amazon Clone: storefront" width="100%" /></a>
 
@@ -61,7 +61,7 @@ Product pages, a basket that survives a reload, a checkout summary and Firebase 
 
 ### IP Address Tracker
 
-[Live site](https://myip-tracker.vercel.app) · [Source](https://github.com/Sabbagh96/ipAddress-tracker)
+<a href="https://myip-tracker.vercel.app"><img src="assets/live.svg" alt="Live site" height="26" /></a> <a href="https://github.com/Sabbagh96/ipAddress-tracker"><img src="assets/code.svg" alt="Source code" height="26" /></a>
 
 <a href="https://myip-tracker.vercel.app"><img src="docs/shots/ip-tracker.png" alt="IP Address Tracker: ip and location lookup" width="100%" /></a>
 
@@ -73,7 +73,7 @@ Search any IP or domain and see it on a live map, with location, timezone and IS
 
 ### WorldWise
 
-[Live site](https://worldwise-cities.vercel.app) · [Source](https://github.com/Sabbagh96/world-wise)
+<a href="https://worldwise-cities.vercel.app"><img src="assets/live.svg" alt="Live site" height="26" /></a> <a href="https://github.com/Sabbagh96/world-wise"><img src="assets/code.svg" alt="Source code" height="26" /></a>
 
 <a href="https://worldwise-cities.vercel.app"><img src="docs/shots/worldwise.png" alt="WorldWise: travel diary on a live map" width="100%" /></a>
 
@@ -85,7 +85,7 @@ Pin the cities you visit, keep notes and dates, search any place and ask an assi
 
 ### TaskFlow
 
-[Live site](https://taskflow-stack.vercel.app) · [Source](https://github.com/Sabbagh96/taskflow-fullstack)
+<a href="https://taskflow-stack.vercel.app"><img src="assets/live.svg" alt="Live site" height="26" /></a> <a href="https://github.com/Sabbagh96/taskflow-fullstack"><img src="assets/code.svg" alt="Source code" height="26" /></a>
 
 <a href="https://taskflow-stack.vercel.app"><img src="docs/shots/taskflow.png" alt="TaskFlow: full-stack task manager" width="100%" /></a>
 
@@ -99,7 +99,7 @@ A React 19 dashboard on an Express 5 and MongoDB API, with validation, filtering
 
 ### usePopcorn
 
-[Live site](https://mibrahim-movies.vercel.app) · [Source](https://github.com/Sabbagh96/usePopcorn)
+<a href="https://mibrahim-movies.vercel.app"><img src="assets/live.svg" alt="Live site" height="26" /></a> <a href="https://github.com/Sabbagh96/usePopcorn"><img src="assets/code.svg" alt="Source code" height="26" /></a>
 
 <a href="https://mibrahim-movies.vercel.app"><img src="docs/shots/popcorn.png" alt="usePopcorn: movie search and watchlist" width="100%" /></a>
 
