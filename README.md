@@ -23,49 +23,71 @@ I learn quickly, I like reading other people's code, and I am looking for a juni
 
 ## Selected work
 
-<a href="https://awn-meals.vercel.app"><img src="docs/shots/awn-live.png" alt="Awn: surplus food donation platform" width="100%" /></a>
+### Awn
 
-**[Awn](https://awn-meals.vercel.app)** — Surplus food donation platform · [live](https://awn-meals.vercel.app) · [code](https://github.com/Sabbagh96/awn-platform)
+[Live site](https://awn-meals.vercel.app) · [Source](https://github.com/Sabbagh96/awn-platform)
+
+<a href="https://awn-meals.vercel.app"><img src="docs/shots/awn-live.png" alt="Awn: surplus food donation platform" width="100%" /></a>
 
 Donors post meals, charities reserve them, volunteers deliver, and one admin dashboard tracks the impact, across four roles.
 
 <img src="https://img.shields.io/badge/React%2019-61dafb?style=flat-square&logo=react&logoColor=0b3a45" alt="React 19" height="22" /> <img src="https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=04372a" alt="Supabase" height="22" /> <img src="https://img.shields.io/badge/Bootstrap-7952b3?style=flat-square&logo=bootstrap&logoColor=ffffff" alt="Bootstrap" height="22" /> <img src="https://img.shields.io/badge/React%20Router-ca4245?style=flat-square&logo=reactrouter&logoColor=ffffff" alt="React Router" height="22" />
 
-<a href="https://wild-oasis-hq.vercel.app/dashboard"><img src="docs/shots/wild-oasis.png" alt="The Wild Oasis: hotel operations dashboard" width="100%" /></a>
+---
 
-**[The Wild Oasis](https://wild-oasis-hq.vercel.app/dashboard)** — Hotel operations dashboard · [live](https://wild-oasis-hq.vercel.app/dashboard) · [code](https://github.com/Sabbagh96/the-wild-oasis)
+### The Wild Oasis
+
+[Live site](https://wild-oasis-hq.vercel.app/dashboard) · [Source](https://github.com/Sabbagh96/the-wild-oasis)
+
+<a href="https://wild-oasis-hq.vercel.app/dashboard"><img src="docs/shots/wild-oasis.png" alt="The Wild Oasis: hotel operations dashboard" width="100%" /></a>
 
 Cabins, bookings, check-ins and a seven-day sales chart, with email auth and row-level security on Supabase.
 
 <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0b3a45" alt="React" height="22" /> <img src="https://img.shields.io/badge/TanStack%20Query-ff4154?style=flat-square&logo=reactquery&logoColor=ffffff" alt="TanStack Query" height="22" /> <img src="https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=04372a" alt="Supabase" height="22" /> <img src="https://img.shields.io/badge/Recharts-8884d8?style=flat-square&labelColor=8884d8&color=8884d8" alt="Recharts" height="22" />
 
-<a href="https://mibrahim-store.vercel.app"><img src="docs/shots/store.png" alt="Amazon Clone: storefront" width="100%" /></a>
+---
 
-**[Amazon Clone](https://mibrahim-store.vercel.app)** — Storefront · [live](https://mibrahim-store.vercel.app) · [code](https://github.com/Sabbagh96/Amazon-clone)
+### Amazon Clone
+
+[Live site](https://mibrahim-store.vercel.app) · [Source](https://github.com/Sabbagh96/Amazon-clone)
+
+<a href="https://mibrahim-store.vercel.app"><img src="docs/shots/store.png" alt="Amazon Clone: storefront" width="100%" /></a>
 
 Product pages, a basket that survives a reload, a checkout summary and Firebase sign-in.
 
 <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0b3a45" alt="React" height="22" /> <img src="https://img.shields.io/badge/Redux%20Toolkit-764abc?style=flat-square&logo=redux&logoColor=ffffff" alt="Redux Toolkit" height="22" /> <img src="https://img.shields.io/badge/MUI-007fff?style=flat-square&logo=mui&logoColor=ffffff" alt="MUI" height="22" /> <img src="https://img.shields.io/badge/Firebase-ffca28?style=flat-square&logo=firebase&logoColor=4a2c00" alt="Firebase" height="22" />
 
-<a href="https://myip-tracker.vercel.app"><img src="docs/shots/ip-tracker.png" alt="IP Address Tracker: ip and location lookup" width="100%" /></a>
+---
 
-**[IP Address Tracker](https://myip-tracker.vercel.app)** — IP and location lookup · [live](https://myip-tracker.vercel.app) · [code](https://github.com/Sabbagh96/ipAddress-tracker)
+### IP Address Tracker
+
+[Live site](https://myip-tracker.vercel.app) · [Source](https://github.com/Sabbagh96/ipAddress-tracker)
+
+<a href="https://myip-tracker.vercel.app"><img src="docs/shots/ip-tracker.png" alt="IP Address Tracker: ip and location lookup" width="100%" /></a>
 
 Search any IP or domain and see it on a live map, with location, timezone and ISP resolved on the spot.
 
 <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0b3a45" alt="React" height="22" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-06b6d4?style=flat-square&logo=tailwindcss&logoColor=04303a" alt="Tailwind CSS" height="22" /> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=ffffff" alt="Leaflet" height="22" />
 
-<a href="https://worldwise-cities.vercel.app"><img src="docs/shots/worldwise.png" alt="WorldWise: travel diary on a live map" width="100%" /></a>
+---
 
-**[WorldWise](https://worldwise-cities.vercel.app)** — Travel diary on a live map · [live](https://worldwise-cities.vercel.app) · [code](https://github.com/Sabbagh96/world-wise)
+### WorldWise
+
+[Live site](https://worldwise-cities.vercel.app) · [Source](https://github.com/Sabbagh96/world-wise)
+
+<a href="https://worldwise-cities.vercel.app"><img src="docs/shots/worldwise.png" alt="WorldWise: travel diary on a live map" width="100%" /></a>
 
 Pin the cities you visit, keep notes and dates, search any place and ask an assistant for trip ideas.
 
 <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0b3a45" alt="React" height="22" /> <img src="https://img.shields.io/badge/React%20Router-ca4245?style=flat-square&logo=reactrouter&logoColor=ffffff" alt="React Router" height="22" /> <img src="https://img.shields.io/badge/Express-444444?style=flat-square&logo=express&logoColor=ffffff" alt="Express" height="22" /> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=ffffff" alt="Leaflet" height="22" />
 
-<a href="https://taskflow-stack.vercel.app"><img src="docs/shots/taskflow.png" alt="TaskFlow: full-stack task manager" width="100%" /></a>
+---
 
-**[TaskFlow](https://taskflow-stack.vercel.app)** — Full-stack task manager · [live](https://taskflow-stack.vercel.app) · [code](https://github.com/Sabbagh96/taskflow-fullstack)
+### TaskFlow
+
+[Live site](https://taskflow-stack.vercel.app) · [Source](https://github.com/Sabbagh96/taskflow-fullstack)
+
+<a href="https://taskflow-stack.vercel.app"><img src="docs/shots/taskflow.png" alt="TaskFlow: full-stack task manager" width="100%" /></a>
 
 A React 19 dashboard on an Express 5 and MongoDB API, with validation, filtering and no mock data.
 
@@ -73,17 +95,19 @@ A React 19 dashboard on an Express 5 and MongoDB API, with validation, filtering
 
 <img src="https://img.shields.io/badge/React%2019-61dafb?style=flat-square&logo=react&logoColor=0b3a45" alt="React 19" height="22" /> <img src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=ffffff" alt="Vite" height="22" /> <img src="https://img.shields.io/badge/Express-444444?style=flat-square&logo=express&logoColor=ffffff" alt="Express" height="22" /> <img src="https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=ffffff" alt="MongoDB" height="22" />
 
-<a href="https://mibrahim-movies.vercel.app"><img src="docs/shots/popcorn.png" alt="usePopcorn: movie search and watchlist" width="100%" /></a>
+---
 
-**[usePopcorn](https://mibrahim-movies.vercel.app)** — Movie search and watchlist · [live](https://mibrahim-movies.vercel.app) · [code](https://github.com/Sabbagh96/usePopcorn)
+### usePopcorn
+
+[Live site](https://mibrahim-movies.vercel.app) · [Source](https://github.com/Sabbagh96/usePopcorn)
+
+<a href="https://mibrahim-movies.vercel.app"><img src="docs/shots/popcorn.png" alt="usePopcorn: movie search and watchlist" width="100%" /></a>
 
 Search any film, open its details, rate it with a reusable star component and keep a watchlist in the browser.
 
 <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0b3a45" alt="React" height="22" /> <img src="https://img.shields.io/badge/OMDb%20API-f5c518?style=flat-square&labelColor=f5c518&color=f5c518" alt="OMDb API" height="22" /> <img src="https://img.shields.io/badge/localStorage-9aa2ab?style=flat-square&labelColor=9aa2ab&color=9aa2ab" alt="localStorage" height="22" />
 
-<div align="center">
-  <img src="docs/rule.svg" alt="" width="100%" />
-</div>
+---
 
 ## Tools I work with
 
