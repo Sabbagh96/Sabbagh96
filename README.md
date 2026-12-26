@@ -6,6 +6,13 @@
   <img src="docs/rule.svg" alt="" width="100%" />
 </div>
 
+<div align="center">
+  <a href="https://github.com/Sabbagh96"><img src="https://img.shields.io/badge/GitHub-Sabbagh96-181717?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub: Sabbagh96" height="34" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-ibrahim-112a5b22b"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Ibrahim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn: Mohamed Ibrahim" height="34" /></a>
+  <a href="mailto:mohamed.ibrahim3174@gmail.com"><img src="https://img.shields.io/badge/Email-mohamed.ibrahim3174%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email Mohamed Ibrahim" height="34" /></a>
+  <a href="https://mohamed-ibrahim-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live%20site-2F5D8C?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Live portfolio" height="34" /></a>
+</div>
+
 I'm a frontend developer based in Cairo. I build web applications with React on the front end and Node on the back, and I care about the details that make a product feel finished rather than the ones that just make it work.
 
 I learn quickly, I like reading other people's code, and I am looking for a junior frontend or full-stack role where I can grow alongside people who care about their craft.
@@ -16,7 +23,7 @@ I learn quickly, I like reading other people's code, and I am looking for a juni
 
 ## Selected work
 
-<a href="https://awn-meals.vercel.app"><img src="docs/shots/awn.png" alt="Awn: surplus food donation platform" width="100%" /></a>
+<a href="https://awn-meals.vercel.app"><img src="docs/shots/awn.png?v=2" alt="Awn: surplus food donation platform" width="100%" /></a>
 
 **[Awn](https://awn-meals.vercel.app)** — Surplus food donation platform · [live](https://awn-meals.vercel.app) · [code](https://github.com/Sabbagh96/awn-platform)
 
