@@ -22,8 +22,6 @@ I learn quickly, I like reading other people's code, and I am looking for a juni
 
 Donors post meals, charities reserve them, volunteers deliver, and one admin dashboard tracks the impact, across four roles.
 
-*The landing page is live; the meal data needs a Supabase project.*
-
 <img src="https://img.shields.io/badge/React%2019-61dafb?style=flat-square&logo=react&logoColor=0b3a45" alt="React 19" height="22" /> <img src="https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=04372a" alt="Supabase" height="22" /> <img src="https://img.shields.io/badge/Bootstrap-7952b3?style=flat-square&logo=bootstrap&logoColor=ffffff" alt="Bootstrap" height="22" /> <img src="https://img.shields.io/badge/React%20Router-ca4245?style=flat-square&logo=reactrouter&logoColor=ffffff" alt="React Router" height="22" />
 
 <a href="https://wild-oasis-hq.vercel.app/dashboard"><img src="docs/shots/wild-oasis.png" alt="The Wild Oasis: hotel operations dashboard" width="100%" /></a>
