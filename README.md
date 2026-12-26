@@ -7,10 +7,10 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/Sabbagh96"><img src="https://img.shields.io/badge/GitHub-Sabbagh96-181717?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub: Sabbagh96" height="34" /></a>
-  <a href="https://www.linkedin.com/in/mohamed-ibrahim-112a5b22b"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Ibrahim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn: Mohamed Ibrahim" height="34" /></a>
-  <a href="mailto:mohamed.ibrahim3174@gmail.com"><img src="https://img.shields.io/badge/Email-mohamed.ibrahim3174%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email Mohamed Ibrahim" height="34" /></a>
-  <a href="https://mohamed-ibrahim-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live%20site-2F5D8C?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Live portfolio" height="34" /></a>
+  <a href="https://github.com/Sabbagh96"><img src="https://img.shields.io/badge/GitHub-Sabbagh96-181717?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" height="30" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-ibrahim-112a5b22b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" height="30" /></a>
+  <a href="mailto:mohamed.ibrahim3174@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" height="30" /></a>
+  <a href="https://mohamed-ibrahim-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2F5D8C?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfolio" height="30" /></a>
 </div>
 
 I'm a frontend developer based in Cairo. I build web applications with React on the front end and Node on the back, and I care about the details that make a product feel finished rather than the ones that just make it work.
