@@ -27,7 +27,7 @@ I learn quickly, I like reading other people's code, and I am looking for a juni
 
 <a href="https://awn-meals.vercel.app"><img src="assets/live.svg" alt="Live site" height="26" /></a> <a href="https://github.com/Sabbagh96/awn-platform"><img src="assets/code.svg" alt="Source code" height="26" /></a>
 
-<a href="https://awn-meals.vercel.app"><img src="docs/shots/awn-live.png" alt="Awn: surplus food donation platform" width="100%" /></a>
+<a href="https://awn-meals.vercel.app"><img src="docs/shots/awn-home.png" alt="Awn: surplus food donation platform" width="100%" /></a>
 
 Donors post meals, charities reserve them, volunteers deliver, and one admin dashboard tracks the impact, across four roles.
 
