@@ -23,7 +23,7 @@ I learn quickly, I like reading other people's code, and I am looking for a juni
 
 ## Selected work
 
-<a href="https://awn-meals.vercel.app"><img src="docs/shots/awn.png?v=2" alt="Awn: surplus food donation platform" width="100%" /></a>
+<a href="https://awn-meals.vercel.app"><img src="docs/shots/awn-live.png" alt="Awn: surplus food donation platform" width="100%" /></a>
 
 **[Awn](https://awn-meals.vercel.app)** — Surplus food donation platform · [live](https://awn-meals.vercel.app) · [code](https://github.com/Sabbagh96/awn-platform)
 
